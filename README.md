@@ -1,46 +1,46 @@
 # XiaX Games
 
-**XiaX Games** to launcher do gier tworzony przez **QiuX Project** (2026/2027), zaprojektowany z myślą o wygodnym pobieraniu, zarządzaniu i uruchamianiu gier w jednym miejscu.
+**XiaX Games** is a game launcher developed by **QiuX Project** (2026/2027), designed for convenient game downloading, management, and launching in one place.
 
 ---
 
-## Pobieranie i instalacja
+## Download and Installation
 
-1. Przejdź do zakładki **Releases** po prawej stronie repozytorium (lub na oficjalną stronę wydania **QiuX Project**).
-2. Pobierz najnowszą oficjalną paczkę / instalator **XiaX Games**.
-3. Uruchom instalator na swoim komputerze i postępuj zgodnie z instrukcjami na ekranie.
+1. Go to the **Releases** tab on the right side of the repository (or visit the official **QiuX Project** release page).
+2. Download the latest official **XiaX Games** package or installer.
+3. Run the installer on your computer and follow the on-screen instructions.
 
-> Pobieraj **XiaX Games** wyłącznie z oficjalnych źródeł udostępnionych przez **QiuX Project**, aby mieć pewność, że plik jest kompletny, aktualny i niezmodyfikowany.
-
----
-
-## Najważniejsze funkcje
-
-* **Biblioteka i uruchamianie gier** – szybki dostęp do zainstalowanych tytułów w jednym launcherze.
-* **Pobieranie i aktualizacje** – wygodne pobieranie gier oraz zarządzanie ich wersjami.
-* **Nowoczesny interfejs** – przejrzysty układ zaprojektowany pod wygodne korzystanie na komputerze.
-* **Rozwój (2026/2027)** – projekt aktywnie rozwijany przez **QiuX Project**.
+> Download **XiaX Games** only from official sources provided by **QiuX Project** to ensure the file is complete, up to date, and unmodified.
 
 ---
 
-## Wymagania i informacje techniczne
+## Key Features
 
-* **System operacyjny:** Windows (zgodnie z wydaniem w zakładce Releases)
-* **Połączenie z internetem:** wymagane do pobierania plików, aktualizacji oraz usług sieciowych (jeśli aktywne)
-
----
-
-## Licencja i zasady korzystania
-
-Projekt **XiaX Games** jest objęty licencją własnościową **Licencja Użytkownika Końcowego i Własnościowa XiaX Games (Wersja 1.0)** — pełna treść znajduje się w pliku [`LICENSE`](./LICENSE).
-
-* **Gracze i użytkownicy końcowi** mogą bezpłatnie pobierać, instalować i uruchamiać oficjalny launcher do osobistego użytku związanego z grami.
-* **Kopiowanie 1 do 1, klonowanie, tworzenie forków, modyfikowanie, dekompilacja oraz ponowne rozpowszechnianie** projektu lub jego zasobów pod tą samą albo zmienioną nazwą bez uprzedniej pisemnej zgody **QiuX Project** są surowo zabronione.
+* **Game Library and Launching** – quick access to installed titles in a single launcher.
+* **Downloads and Updates** – easy game downloading and version management.
+* **Clean Interface** – streamlined layout built for smooth desktop use.
+* **Active Development (2026/2027)** – actively developed by **QiuX Project**.
 
 ---
 
-## Autor
+## System Requirements and Technical Info
 
-* **Projekt:** XiaX Games
-* **Twórca / Autor:** QiuX Project
-* **Lata:** 2026/2027
+* **Operating System:** Windows (as specified in the Releases build)
+* **Internet Connection:** required for file downloads, updates, and online services (when enabled)
+
+---
+
+## License and Terms of Use
+
+**XiaX Games** is governed by the proprietary **XiaX Games End User and Proprietary License (Version 1.0)** — see the full text in the [`LICENSE`](./LICENSE) file.
+
+* **Players and end users** may freely download, install, and run the official launcher for personal gaming use.
+* **1:1 copying, cloning, forking, modifying, decompiling, or redistributing** the project or its assets under the same or a changed name without prior written permission from **QiuX Project** is strictly prohibited.
+
+---
+
+## Author
+
+* **Project:** XiaX Games
+* **Creator / Author:** QiuX Project
+* **Years:** 2026/2027
