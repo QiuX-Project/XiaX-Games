@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <defs>
+    <!-- Outer Metallic Frame Gradient (XiaX Violet -> Blue) -->
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc" />
+      <stop offset="50%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+
+    <!-- Deep Obsidian Header -->
+    <linearGradient id="headerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070812" />
+      <stop offset="100%" stop-color="#13172d" />
+    </linearGradient>
+
+    <!-- 18+ Crimson-Ruby Studio Core -->
+    <linearGradient id="coreBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" />
+      <stop offset="26%" stop-color="#e11d48" />
+      <stop offset="72%" stop-color="#9f1239" />
+      <stop offset="100%" stop-color="#4c0519" />
+    </linearGradient>
+
+    <!-- Metallic Number Highlight -->
+    <linearGradient id="numGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="68%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#fecdd3" />
+    </linearGradient>
+
+    <!-- Subtle Specular Diagonal Sheen -->
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.22)" />
+      <stop offset="45%" stop-color="rgba(255,255,255,0.03)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0.0)" />
+    </linearGradient>
+
+    <filter id="numShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#2a0210" flood-opacity="0.72" />
+    </filter>
+  </defs>
+
+  <!-- Distinctive Chamfered Shield Silhouette (Angled Top-Left & Bottom-Right Corners) -->
+  <polygon
+    points="28,4 186,4 196,14 196,208 170,236 14,236 4,226 4,28"
+    fill="#06070f"
+    stroke="url(#frameGrad)"
+    stroke-width="4"
+  />
+
+  <!-- Inner Core Field (18+ Ruby Gradient) -->
+  <polygon
+    points="31,56 188,56 188,194 166,216 12,216 12,56"
+    fill="url(#coreBg)"
+  />
+
+  <!-- Subtle Etched XiaX Diagonal 'X' Watermark Inside Core -->
+  <g opacity="0.11" fill="#ffffff">
+    <polygon points="48,74 72,74 152,196 128,196" />
+    <polygon points="128,74 152,74 72,196 48,196" />
+  </g>
+
+  <!-- Specular Glass Sheen Across Top-Left -->
+  <polygon
+    points="31,56 188,56 188,118 12,162 12,56"
+    fill="url(#sheenGrad)"
+  />
+
+  <!-- Top Angled Header Bar: XEGI -->
+  <polygon
+    points="29,8 188,8 192,16 192,54 8,54 8,29"
+    fill="url(#headerBg)"
+  />
+
+  <!-- Signature XiaX Slash Accent on Left of Header -->
+  <polygon points="22,18 33,18 24,44 13,44" fill="url(#frameGrad)" />
+  <polygon points="36,18 42,18 33,44 27,44" fill="#60a5fa" opacity="0.85" />
+
+  <!-- XEGI Brand Title -->
+  <text x="112" y="40" text-anchor="middle" fill="#ffffff"
+        font-family="Rajdhani, Segoe UI, Arial Black, sans-serif"
+        font-weight="800" font-size="27" letter-spacing="6">XEGI</text>
+
+  <!-- Crisp Neon Divider Line -->
+  <rect x="8" y="53" width="184" height="3" fill="url(#frameGrad)" />
+
+  <!-- Bold Sculpted Age Number: 18+ -->
+  <g filter="url(#numShadow)">
+    <text x="88" y="168" text-anchor="middle" fill="url(#numGrad)"
+          font-family="Rajdhani, Segoe UI, Arial Black, sans-serif"
+          font-weight="900" font-size="96" letter-spacing="-4">18</text>
+    <text x="158" y="122" text-anchor="middle" fill="#ffffff"
+          font-family="Rajdhani, Segoe UI, Arial Black, sans-serif"
+          font-weight="900" font-size="44">+</text>
+  </g>
+
+  <!-- Bottom Architectural Bar: XIAX GAMES -->
+  <polygon
+    points="12,196 188,196 168,228 12,228"
+    fill="#070913"
+  />
+  <rect x="12" y="195" width="176" height="2" fill="rgba(255,255,255,0.22)" />
+  <text x="96" y="217" text-anchor="middle" fill="#cbd5e1"
+        font-family="Segoe UI, Inter, Arial, sans-serif"
+        font-weight="700" font-size="11.5" letter-spacing="2.8">XIAX GAMES</text>
+</svg>
