@@ -1,4 +1,6 @@
 // XiaX Games — FlowOS-style 120 FPS Fluid Glass Animations & Interactive Gallery
+document.addEventListener("selectstart", (e) => e.preventDefault());
+document.addEventListener("dragstart", (e) => e.preventDefault());
 
 // 1. Scroll Progress Bar
 const progressBar = document.createElement("div");
